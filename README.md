@@ -4,3 +4,5 @@ Vidéos courtes prêtes à publier, hébergées ici pour la programmation sur le
 
 - `short-tableau-electrique.mp4` : recherche de panne sur un tableau électrique domestique. Voix : Kyutai Pocket TTS, CC BY 4.0.
 - `short-bac-si-2026-vtt.mp4` : question corrigée du bac SI 2026 (suspension de VTT). Voix de synthèse : Qwen3-TTS (Apache 2.0). Sujet d'après éduscol STI, CC BY-NC-SA 2.0 FR.
+- `short-bts-scbh-2023-chalet.mp4` : pourquoi une maison à 8 côtés perd moins de chaleur (BTS SCBH 2023). Voix de synthèse : Qwen3-TTS (Apache 2.0). Sujet d'après éduscol STI, CC BY-NC-SA 2.0 FR.
+- `short-bac-sti2d-2026-helistation.mp4` : décoder l'immatriculation d'un hélicoptère (bac STI2D 2026). Mêmes crédits.
