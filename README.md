@@ -9,3 +9,4 @@ Vidéos courtes prêtes à publier, hébergées ici pour la programmation sur le
 - `short-bac-nsi-2025-dichotomie.mp4` : retrouver un livre parmi mille en dix essais (bac NSI 2025, dichotomie). Mêmes crédits.
 - `short-panne-electrique-multiprise.mp4` : soirée raclette, pourquoi les prises du séjour coupent (atelier de diagnostic). Voix de synthèse : Qwen3-TTS (Apache 2.0).
 - `short-bts-mv-2025-moteur-4-temps.mp4` : un moteur diesel sans bougie, qu'est-ce qui allume le gazole ? (BTS MV 2025). Voix de synthèse : Qwen3-TTS (Apache 2.0). Sujet d'après éduscol STI, CC BY-NC-SA 2.0 FR.
+- `short-bac-nsi-2025-numero-secu.mp4` : comment un site repère un chiffre faux dans un numéro de Sécu (bac NSI 2025, clé 97 ; numéro fictif). Voix de synthèse : Qwen3-TTS (Apache 2.0). Sujet d'après éduscol STI, CC BY-NC-SA 2.0 FR.
