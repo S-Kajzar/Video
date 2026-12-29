@@ -7,3 +7,5 @@ Vidéos courtes prêtes à publier, hébergées ici pour la programmation sur le
 - `short-bts-scbh-2023-chalet.mp4` : pourquoi une maison à 8 côtés perd moins de chaleur (BTS SCBH 2023). Voix de synthèse : Qwen3-TTS (Apache 2.0). Sujet d'après éduscol STI, CC BY-NC-SA 2.0 FR.
 - `short-bac-sti2d-2026-helistation.mp4` : décoder l'immatriculation d'un hélicoptère (bac STI2D 2026). Mêmes crédits.
 - `short-bac-nsi-2025-dichotomie.mp4` : retrouver un livre parmi mille en dix essais (bac NSI 2025, dichotomie). Mêmes crédits.
+- `short-panne-electrique-multiprise.mp4` : soirée raclette, pourquoi les prises du séjour coupent (atelier de diagnostic). Voix de synthèse : Qwen3-TTS (Apache 2.0).
+- `short-bts-mv-2025-moteur-4-temps.mp4` : un moteur diesel sans bougie, qu'est-ce qui allume le gazole ? (BTS MV 2025). Voix de synthèse : Qwen3-TTS (Apache 2.0). Sujet d'après éduscol STI, CC BY-NC-SA 2.0 FR.
