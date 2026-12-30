@@ -1,0 +1,38 @@
+{
+  "videos": [
+    {
+      "id": "freinage-v2",
+      "date": "2026-12-30T18:00:00+01:00",
+      "titre": "50 km/h : combien de mètres pour être à l'arrêt ? BTS MV 2025",
+      "description": "Tu roules à 50 km/h, un ballon surgit, tu freines. Combien de mètres pour être à l'arrêt ?\n\nÀ retenir : au freinage, la charge se reporte vers l'avant. Les roues arrière sont moins appuyées au sol, donc elles transmettent moins d'effort. Pour cette voiture de 2 245 kg, distance de freinage à 50 km/h :\n- roues arrière seules : 32 m\n- roues avant seules : 18 m\n- quatre roues : 12 m\n(sol sec, sans compter le temps de réaction)\n\nC'est une vraie question de BTS MV 2025. Le sujet complet, avec correction interactive et note en direct, est gratuit et sans inscription sur industrie.education (rubrique Annales).\n\nSujet d'après éduscol STI, BTS MV 2025, Polynésie, CC BY-NC-SA 2.0 FR.\nVoix de synthèse : Qwen3-TTS (Apache 2.0).\n\n#btsmv #freinage #mecanique #maintenancedesvehicules #bts",
+      "motsCles": [
+        "BTS MV",
+        "distance de freinage",
+        "freinage",
+        "transfert de charge",
+        "annales",
+        "corrigé"
+      ],
+      "video": "https://raw.githubusercontent.com/S-Kajzar/Video/ef7fbfa892fb55e1d33023c7ecf6abfd2c735db2/short-bts-mv-2025-freinage.mp4",
+      "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/ef7fbfa892fb55e1d33023c7ecf6abfd2c735db2/short-bts-mv-2025-freinage-couverture.jpg"
+    },
+    {
+      "id": "numero-secu",
+      "date": "2026-12-31T15:00:00+01:00",
+      "titre": "Numéro de Sécu : comment le site repère un chiffre faux ? Bac NSI",
+      "description": "Tu tapes ton numéro de Sécu, un seul chiffre faux, et le site le refuse aussitôt. Comment il le sait ?\n\nÀ retenir : les 2 derniers chiffres sont une clé de contrôle. Les 13 premiers chiffres plus la clé donnent toujours un multiple de 97. Avec un chiffre faux, la division ne tombe plus juste. Et comme 97 est un nombre premier, il repère aussi deux chiffres voisins inversés.\n\nEn Python, la vérification tient en une ligne : (n + k) % 97 == 0\n\nC'est une vraie question du bac NSI 2025. Le sujet complet, avec correction interactive et note en direct, est gratuit et sans inscription sur industrie.education (rubrique Annales).\n\nLe numéro montré est fictif.\nSujet d'après éduscol STI, bac NSI 2025, Asie, jour 2, CC BY-NC-SA 2.0 FR.\nVoix de synthèse : Qwen3-TTS (Apache 2.0).\n\n#nsi #bac2027 #python #informatique #terminale",
+      "motsCles": [
+        "bac NSI",
+        "NSI",
+        "Python",
+        "clé de contrôle",
+        "numéro de sécurité sociale",
+        "modulo 97",
+        "annales",
+        "corrigé"
+      ],
+      "video": "https://raw.githubusercontent.com/S-Kajzar/Video/d20e5b8266c60c085e433b581f59996dd1dd5ecd/short-bac-nsi-2025-numero-secu.mp4",
+      "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/d20e5b8266c60c085e433b581f59996dd1dd5ecd/short-bac-nsi-2025-numero-secu-couverture.jpg"
+    }
+  ]
+}

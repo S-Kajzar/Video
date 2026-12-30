@@ -11,3 +11,7 @@ Vidéos courtes prêtes à publier, hébergées ici pour la programmation sur le
 - `short-bts-mv-2025-moteur-4-temps.mp4` : un moteur diesel sans bougie, qu'est-ce qui allume le gazole ? (BTS MV 2025). Voix de synthèse : Qwen3-TTS (Apache 2.0). Sujet d'après éduscol STI, CC BY-NC-SA 2.0 FR.
 - `short-bac-nsi-2025-numero-secu.mp4` : comment un site repère un chiffre faux dans un numéro de Sécu (bac NSI 2025, clé 97 ; numéro fictif). Voix de synthèse : Qwen3-TTS (Apache 2.0). Sujet d'après éduscol STI, CC BY-NC-SA 2.0 FR.
 - `short-bts-mv-2025-freinage.mp4` : à 50 km/h, combien de mètres pour être à l'arrêt ? (BTS MV 2025, Polynésie). Voix de synthèse : Qwen3-TTS (Apache 2.0). Sujet d'après éduscol STI, CC BY-NC-SA 2.0 FR.
+
+## Envoi sur YouTube
+
+`youtube/envoi-youtube.gs` : script installé dans Google Apps Script sur le compte de la chaîne. Il lit `youtube/programme.json` toutes les 5 minutes et publie les vidéos dont la date est passée. Aucun jeton dans ce dépôt.
