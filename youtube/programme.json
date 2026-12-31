@@ -33,56 +33,6 @@
       ],
       "video": "https://raw.githubusercontent.com/S-Kajzar/Video/d20e5b8266c60c085e433b581f59996dd1dd5ecd/short-bac-nsi-2025-numero-secu.mp4",
       "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/d20e5b8266c60c085e433b581f59996dd1dd5ecd/short-bac-nsi-2025-numero-secu-couverture.jpg"
-    },
-    {
-      "id": "panneau-solaire",
-      "date": "2027-01-01T11:00:00+01:00",
-      "titre": "Grand soleil : pourquoi tes panneaux solaires donnent 0 watt ?",
-      "description": "Grand soleil, et tes panneaux solaires affichent 0 watt. Un nuage passe ? Ils redémarrent. Bizarre ?\n\nÀ retenir : un mauvais contact se mesure quand le courant passe. Ici, une seule borne desserrée fait environ 2,4 Ω. À 3 A, elle fait perdre 7 V. En plein soleil, à 10 A, l'écart monte à 24 V : la tension dépasse 253 V et les onduleurs se coupent pour se protéger. Et la borne dégage 240 W, avec un risque d'incendie.\n\nÀ toi de chercher la panne sur le tableau simulé : gratuit et sans inscription, sur industrie.education (rubrique Maintenance).\n\nSimulation pédagogique : sur une vraie installation, on fait appel à une personne habilitée.\nVoix de synthèse : Qwen3-TTS (Apache 2.0).\n\n#panneausolaire #photovoltaique #electricite #melec #maintenance",
-      "motsCles": [
-        "panneau solaire",
-        "photovoltaïque",
-        "onduleur",
-        "loi d'Ohm",
-        "mauvais contact",
-        "bac pro MELEC",
-        "maintenance"
-      ],
-      "video": "https://raw.githubusercontent.com/S-Kajzar/Video/e78716fe6c799999a456279906660f5c6aebcc88/short-panne-electrique-solaire.mp4",
-      "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/e78716fe6c799999a456279906660f5c6aebcc88/short-panne-electrique-solaire-couverture.jpg"
-    },
-    {
-      "id": "moteur-diesel-v2",
-      "date": "2027-01-02T17:30:00+01:00",
-      "titre": "Moteur diesel sans bougie : qui allume le gazole ? BTS MV 2025",
-      "description": "Dans le moteur de ce camion, il n'y a aucune bougie. Alors, qu'est-ce qui enflamme le gazole ?\n\nÀ retenir : dans un diesel, c'est la compression. Le piston divise le volume d'air par 17,5 et sa température passe de 25 à 390 °C (cycle théorique du sujet). Le gazole injecté dans cet air brûlant s'enflamme tout seul.\n\nC'est une vraie question de BTS MV 2025. Le sujet complet, avec correction interactive et note en direct, est gratuit et sans inscription sur industrie.education (rubrique Annales).\n\nSujet d'après éduscol STI, BTS MV 2025, Métropole, CC BY-NC-SA 2.0 FR.\nVoix de synthèse : Qwen3-TTS (Apache 2.0).\n\n#btsmv #moteurdiesel #mecanique #maintenancedesvehicules #bts",
-      "motsCles": [
-        "BTS MV",
-        "moteur diesel",
-        "moteur 4 temps",
-        "compression",
-        "annales",
-        "corrigé"
-      ],
-      "video": "https://raw.githubusercontent.com/S-Kajzar/Video/e78716fe6c799999a456279906660f5c6aebcc88/short-bts-mv-2025-moteur-4-temps-v2.mp4",
-      "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/e78716fe6c799999a456279906660f5c6aebcc88/short-bts-mv-2025-moteur-4-temps-v2-couverture.jpg"
-    },
-    {
-      "id": "portes-metro",
-      "date": "2027-01-03T16:00:00+01:00",
-      "titre": "Portes du métro : ça fait mal ? Bac STI2D 2026",
-      "description": "Les portes du métro se ferment et tu es au milieu : 100 kg de verre de chaque côté. Ça fait mal ?\n\nÀ retenir : l'énergie varie avec le carré de la vitesse, E = ½ × m × v². La norme limite chaque porte à 10 J, soit 0,45 m/s au maximum. Ici, elle roule à 0,4 m/s : 8 J, c'est conforme. Deux fois plus vite, ce n'est pas 16 J mais 32 J.\n\nC'est une vraie question du bac STI2D 2026. Le sujet complet, avec correction interactive et note en direct, est gratuit et sans inscription sur industrie.education (rubrique Annales).\n\nSujet d'après éduscol STI, bac STI2D 2026, ITEC, Métropole, septembre, CC BY-NC-SA 2.0 FR.\nVoix de synthèse : Qwen3-TTS (Apache 2.0).\n\n#sti2d #bac2027 #metro #physique #terminale",
-      "motsCles": [
-        "bac STI2D",
-        "ITEC",
-        "énergie cinétique",
-        "métro",
-        "portes palières",
-        "annales",
-        "corrigé"
-      ],
-      "video": "https://raw.githubusercontent.com/S-Kajzar/Video/e78716fe6c799999a456279906660f5c6aebcc88/short-bac-sti2d-2026-portes-metro.mp4",
-      "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/e78716fe6c799999a456279906660f5c6aebcc88/short-bac-sti2d-2026-portes-metro-couverture.jpg"
     }
   ]
 }
