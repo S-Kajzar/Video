@@ -33,6 +33,23 @@
       ],
       "video": "https://raw.githubusercontent.com/S-Kajzar/Video/d20e5b8266c60c085e433b581f59996dd1dd5ecd/short-bac-nsi-2025-numero-secu.mp4",
       "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/d20e5b8266c60c085e433b581f59996dd1dd5ecd/short-bac-nsi-2025-numero-secu-couverture.jpg"
+    },
+    {
+      "id": "marteau-piqueur",
+      "date": "2027-01-02T18:00:00+01:00",
+      "titre": "Marteau-piqueur : le moteur ne frappe jamais !",
+      "description": "Dans ce marteau-piqueur, le moteur ne frappe jamais. Alors, qui casse le béton ?\n\nÀ retenir : c'est l'air qui frappe. Le moteur fait monter et descendre un piston. Le piston écrase l'air, l'air comprimé propulse une masse, et la masse cogne sur le burin. Le piston ne touche jamais la masse. À pleine vitesse : 16 coups par seconde, soit 960 par minute.\n\nMonte le son : chaque choc de la machine donne le rythme.\n\nCours, exercices, annales et ateliers : tout est gratuit et sans inscription sur industrie.education.\n\nMarteau-piqueur électrique, mécanisme simplifié. Musique originale.\nVoix de synthèse : Qwen3-TTS (Apache 2.0).\n\n#marteaupiqueur #commentcamarche #mecanique #chantier #btp",
+      "motsCles": [
+        "marteau-piqueur",
+        "comment ça marche",
+        "mécanique",
+        "air comprimé",
+        "piston",
+        "chantier",
+        "BTP"
+      ],
+      "video": "https://raw.githubusercontent.com/S-Kajzar/Video/1e9ba72a1e9298d0812a0d62b2517376de9fe901/short-marteau-piqueur.mp4",
+      "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/1e9ba72a1e9298d0812a0d62b2517376de9fe901/short-marteau-piqueur-couverture.jpg"
     }
   ]
 }
