@@ -50,6 +50,74 @@
       ],
       "video": "https://raw.githubusercontent.com/S-Kajzar/Video/1e9ba72a1e9298d0812a0d62b2517376de9fe901/short-marteau-piqueur.mp4",
       "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/1e9ba72a1e9298d0812a0d62b2517376de9fe901/short-marteau-piqueur-couverture.jpg"
+    },
+    {
+      "id": "airbag",
+      "date": "2027-01-05T18:00:00+01:00",
+      "titre": "Airbag : gonflé avant un clin d'œil !",
+      "description": "Cligne des yeux. Trop tard : l'airbag est déjà gonflé ! Comment il fait pour aller aussi vite ?\n\nÀ retenir : plus l'arrêt est long, plus l'effort est faible. L'airbag te freine sur une durée plus longue que le volant, donc l'effort sur ton corps diminue.\n- une puce mesure le ralentissement et décide en 30 millisecondes au plus\n- des pastilles brûlent et dégagent de l'azote : environ 60 litres en 30 millisecondes\n- le coussin se vide aussitôt par des trous à l'arrière\n\nUn clin d'œil dure environ 150 millisecondes. Et comme l'airbag sort à plus de 160 km/h, garde 25 cm entre toi et le volant, ceinture attachée.\n\nCours, exercices, annales et ateliers : tout est gratuit et sans inscription sur industrie.education.\n\nMécanisme simplifié, ordres de grandeur côté conducteur.\nVoix de synthèse : Qwen3-TTS (Apache 2.0).\n\n#airbag #commentcamarche #physique #automobile #sti2d",
+      "motsCles": [
+        "airbag",
+        "comment ça marche",
+        "physique",
+        "sécurité routière",
+        "accéléromètre",
+        "automobile",
+        "STI2D"
+      ],
+      "video": "https://raw.githubusercontent.com/S-Kajzar/Video/a6f50a8e1af72e2a0f85b0a34e311bc7979f62ee/short-airbag-clin-d-oeil.mp4",
+      "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/a6f50a8e1af72e2a0f85b0a34e311bc7979f62ee/short-airbag-clin-d-oeil-couverture.jpg"
+    },
+    {
+      "id": "gps",
+      "date": "2027-01-06T18:00:00+01:00",
+      "titre": "Ton GPS n'envoie rien aux satellites !",
+      "description": "Tu es perdu en forêt. Ton téléphone sait où tu es, et pourtant il n'envoie rien aux satellites. Comment il fait ?\n\nÀ retenir : pour trouver ta position, le GPS mesure du temps. Chaque satellite, à environ 20 000 km, envoie l'heure. Le message met à peu près 0,07 seconde à arriver, et ce retard donne la distance.\n- 1 satellite : tu es quelque part sur un cercle\n- 2 satellites : il reste deux points\n- 3 satellites : un seul point\n- le 4e remet l'horloge du téléphone à l'heure, car un millionième de seconde d'erreur, c'est 300 mètres d'écart\n\nCours, exercices, annales et ateliers : tout est gratuit et sans inscription sur industrie.education.\n\nPrincipe simplifié, cercles tracés à la surface de la Terre.\nVoix de synthèse : Qwen3-TTS (Apache 2.0).\n\n#gps #commentcamarche #satellite #physique #sti2d",
+      "motsCles": [
+        "GPS",
+        "comment ça marche",
+        "satellite",
+        "géolocalisation",
+        "physique",
+        "horloge atomique",
+        "STI2D"
+      ],
+      "video": "https://raw.githubusercontent.com/S-Kajzar/Video/a6f50a8e1af72e2a0f85b0a34e311bc7979f62ee/short-gps-position.mp4",
+      "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/a6f50a8e1af72e2a0f85b0a34e311bc7979f62ee/short-gps-position-couverture.jpg"
+    },
+    {
+      "id": "cle-a-chocs",
+      "date": "2027-01-07T18:00:00+01:00",
+      "titre": "Clé à chocs : elle ne pousse pas l'écrou, elle le frappe !",
+      "description": "Une clé à chocs ne pousse pas l'écrou. Alors, comment elle le desserre ?\n\nÀ retenir : elle le frappe. L'air comprimé lance deux marteaux. À chaque tour, ils prennent leur élan et cognent l'enclume, reliée à la douille. Le choc est très bref, donc le couple est très fort, et la main en ressent peu. À pleine vitesse : 20 chocs par seconde, soit 1 200 par minute.\n\nMonte le son : chaque choc de la machine donne le rythme.\n\nCours, exercices, annales et ateliers : tout est gratuit et sans inscription sur industrie.education.\n\nClé à chocs pneumatique, mécanisme simplifié. Musique originale.\nVoix de synthèse : Qwen3-TTS (Apache 2.0).\n\n#cleachocs #commentcamarche #mecanique #garage #outillage",
+      "motsCles": [
+        "clé à chocs",
+        "comment ça marche",
+        "mécanique",
+        "air comprimé",
+        "couple",
+        "garage",
+        "outillage"
+      ],
+      "video": "https://raw.githubusercontent.com/S-Kajzar/Video/a6f50a8e1af72e2a0f85b0a34e311bc7979f62ee/short-cle-a-chocs.mp4",
+      "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/a6f50a8e1af72e2a0f85b0a34e311bc7979f62ee/short-cle-a-chocs-couverture.jpg"
+    },
+    {
+      "id": "qr-code",
+      "date": "2027-01-08T18:00:00+01:00",
+      "titre": "QR code déchiré : pourquoi il marche encore ?",
+      "description": "Ce QR code est déchiré, il manque un morceau. Pourtant, scanne-le : il marche encore ! Comment c'est possible ?\n\nÀ retenir : un QR code transporte de quoi se réparer. Je t'envoie 7 et 5, plus leur somme : 12. Tu perds le 5 ? 12 - 7 = 5, tu le retrouves. Le QR code fait pareil, avec des équations plus malignes : le code de Reed-Solomon. Au niveau le plus solide (H), il peut perdre jusqu'à 30 % de ses données.\n\nSon point faible : les trois grands carrés. Sans eux, le téléphone ne le repère plus.\n\nCours, exercices, annales et ateliers : tout est gratuit et sans inscription sur industrie.education.\n\nPrincipe simplifié.\nVoix de synthèse : Qwen3-TTS (Apache 2.0).\n\n#qrcode #commentcamarche #nsi #maths #informatique",
+      "motsCles": [
+        "QR code",
+        "comment ça marche",
+        "Reed-Solomon",
+        "correction d'erreurs",
+        "NSI",
+        "maths",
+        "informatique"
+      ],
+      "video": "https://raw.githubusercontent.com/S-Kajzar/Video/a6f50a8e1af72e2a0f85b0a34e311bc7979f62ee/short-qr-code-dechire.mp4",
+      "miniature": "https://raw.githubusercontent.com/S-Kajzar/Video/a6f50a8e1af72e2a0f85b0a34e311bc7979f62ee/short-qr-code-dechire-couverture.jpg"
     }
   ]
 }
